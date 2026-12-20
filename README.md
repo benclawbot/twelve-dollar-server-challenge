@@ -1,5 +1,8 @@
 # The $12 Server Challenge
 
+![$12 Server Challenge · Project House](assets/project-house-research-hero.webp)
+
+
 How many users can one **$12/month server** (1 vCPU, 2 GB RAM) handle? 
 
 I benchmarked 8 languages with basic unoptimized code using language defaults. https://www.youtube.com/watch?v=sQXFhh_PiG4
